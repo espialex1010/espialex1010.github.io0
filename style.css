@@ -1,0 +1,58 @@
+
+body { 
+    background-color:crimson;
+    
+    font-weight:900;
+    font-size:x-large;
+}
+
+#capital-letter {
+    color:aliceblue;
+    font-style: initial;
+    font-family: cursive;
+
+
+}
+.Amor{
+       color:aliceblue;
+
+
+}
+.rechazo{
+          color: black;
+        
+          font-style: italic;
+          background-color: aliceblue;
+          width: 400px;
+          height: 100px;
+          
+          
+
+}
+p {
+    font-style:initial;
+    font-family:cursive;
+    color: aliceblue;
+
+
+
+}
+
+.loco {
+       color: black;
+
+       
+
+}
+
+h3{
+background-color: aliceblue;
+width: 300px;
+
+
+}
+
+
+
+
+
